@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domy Skandynawskie - Nowoczesna Budowa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="top-card">
+                <div class="top-card-inner">
+                    <div class="logo"><i class="fas fa-home logo-icon"></i>KrzychBud</div>
+                    <ul class="top-card-nav">
+                        <li><a href="#home">Strona główna</a></li>
+                        <li><a href="#oferta">Oferta</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#onas">O nas</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                    <a href="#kontakt" class="top-card-btn"><i class="fas fa-envelope"></i> Kontakt</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+            <source src="images/drone.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje wideo.
+        </video>
+        <div class="hero-content">
+            <h1>Budowa domów skandynawskich z pasją</h1>
+            <p>Nowoczesne, energooszczędne i harmonijne z naturą. Doświadczenie i precyzja w każdym detalu.</p>
+            <a href="#oferta" class="cta-btn">Oferta usług</a>
+        </div>
+    </section>
+
+    <section id="oferta" class="services">
+        <div class="container">
+            <h2>Oferta usług</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-drafting-compass"></i>
+                    <h3>Projektowanie</h3>
+                    <p>Indywidualne projekty domów skandynawskich z dbałością o detale i funkcjonalność.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Budowa</h3>
+                    <p>Kompleksowa budowa z wysokiej jakości materiałów, terminowo i w budżecie.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-snowflake"></i>
+                    <h3>Izolacja i efektywność</h3>
+                    <p>Zaawansowane systemy izolacji dla maksymalnej energooszczędności.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2>Galeria realizacji</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Dom skandynawski 1" loading="lazy">
+                    <div class="overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&h=400&fit=crop" alt="Dom skandynawski 2" loading="lazy">
+                    <div class="overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop" alt="Dom skandynawski 3" loading="lazy">
+                    <div class="overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="onas" class="about">
+        <div class="container">
+            <h2>O nas</h2>
+            <p>Jesteśmy specjalistami w budowie domów skandynawskich od ponad 10 lat. Łączymy skandynawski minimalizm z polskimi tradycjami, oferując domy zdrowe, ekologiczne i ekonomiczne w eksploatacji. Nasze realizacje zdobią wiele działek w Polsce.</p>
+        </div>
+    </section>
+
+    <section id="kontakt" class="contact contact-modal" aria-hidden="true">
+        <div class="container">
+            <button class="contact-close" aria-label="Zamknij formularz">&times;</button>
+            <h2>Kontakt</h2>
+            <div class="contact-info-modal">
+                <a href="tel:+48500600700" class="contact-detail"><i class="fas fa-phone"></i> +48 500 600 700</a>
+                <a href="https://facebook.com" class="contact-detail" target="_blank" rel="noreferrer"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <span class="contact-detail"><i class="fas fa-map-marker-alt"></i> ul. Leśna 12, 00-001 Warszawa</span>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Imię i nazwisko" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Wiadomość" rows="5" required></textarea>
+                <button type="submit" class="cta-btn">Wyślij</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 KrzychBud. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <a href="https://facebook.com" class="social-floating facebook" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
